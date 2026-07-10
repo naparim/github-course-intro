@@ -22,5 +22,7 @@ Now working with branching.
 
 \[Moodle course still on-going]
 
-GitHub Desktop Practice
+GitHub Desktop Practice...
+
+Creating new branch, committing changes....
 
