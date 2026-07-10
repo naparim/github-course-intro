@@ -18,3 +18,9 @@ Learning Git locally.
 
 Now working with branching.
 
+
+
+\[Moodle course still on-going]
+
+GitHub Desktop Practice
+
