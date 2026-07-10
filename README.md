@@ -8,7 +8,13 @@ I am learning GitHub.
 
 
 
-Moodle course still on-going.
+\[Moodle course still on-going]
 
 Learning Git locally.
+
+
+
+\[Moodle course still on-going]
+
+Now working with branching.
 
